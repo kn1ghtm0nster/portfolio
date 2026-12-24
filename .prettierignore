@@ -1,0 +1,10 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Lockfiles are maintained by package managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
