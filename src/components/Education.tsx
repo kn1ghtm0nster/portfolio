@@ -75,9 +75,7 @@ const Education = () => {
 						whileInView={{ opacity: 1 }}
 						exit={{ opacity: 0 }}
 					>
-						<h2 className="education-title text-warning">
-							Springboard
-						</h2>
+						<h2 className="education-title text-warning">Springboard</h2>
 						<h6 className="education-date">Dec. 2021 - Current</h6>
 					</motion.div>
 				</AnimatePresence>
@@ -92,12 +90,10 @@ const Education = () => {
 							<h4>Overview :</h4>
 							<hr className="text-warning" />
 							<h4 className="overview">
-								700+ hours of hands-on course material, with 1:1
-								industry expert mentor oversight, and completion
-								of 4 in-depth portfolio projects. Mastered
-								skills in front-end web development, back-end
-								web development, databases, and data structures
-								and algorithms.
+								700+ hours of hands-on course material, with 1:1 industry expert
+								mentor oversight, and completion of 4 in-depth portfolio
+								projects. Mastered skills in front-end web development, back-end
+								web development, databases, and data structures and algorithms.
 							</h4>
 						</motion.div>
 					</AnimatePresence>
@@ -146,9 +142,7 @@ const Education = () => {
 						<h2 className="education-title text-warning">
 							The Web Developer Bootcamp 2021 - Udemy
 						</h2>
-						<h6 className="education-date">
-							Jan. 2021 - November 2021
-						</h6>
+						<h6 className="education-date">Jan. 2021 - November 2021</h6>
 					</motion.div>
 				</AnimatePresence>
 				<div>
@@ -162,19 +156,16 @@ const Education = () => {
 							<h4>Overview :</h4>
 							<hr className="text-warning" />
 							<h4 className="overview">
-								65 hours in depth Web Development learning
-								starting with the basic HTML syntax and ending
-								with a full-stack application that contains user
-								authentication and authorization. Up to date
-								Javascript sytnax (ES6, ES2018 and forward) from
-								basic data types and structures to understanding
-								Object Oriented Programming with Javascript.
-								Deep understanding of the HTTP request/response
-								cycle and how to make calls to external
-								services. Introduction to modern technologies
-								such as Node.js, Express.js, and MongoDB as well
-								as learning how to use each technology
-								individually.
+								65 hours in depth Web Development learning starting with the
+								basic HTML syntax and ending with a full-stack application that
+								contains user authentication and authorization. Up to date
+								Javascript sytnax (ES6, ES2018 and forward) from basic data
+								types and structures to understanding Object Oriented
+								Programming with Javascript. Deep understanding of the HTTP
+								request/response cycle and how to make calls to external
+								services. Introduction to modern technologies such as Node.js,
+								Express.js, and MongoDB as well as learning how to use each
+								technology individually.
 							</h4>
 						</motion.div>
 					</AnimatePresence>
@@ -237,10 +228,9 @@ const Education = () => {
 							<h4>Overview :</h4>
 							<hr className="text-warning" />
 							<h4 className="overview">
-								30 hours of Python learning with nearly 200
-								exercises and quizzes. Increase knowledge of
-								Python3 syntax along with deep understanding of
-								Data Structures and Algorithms in the Python
+								30 hours of Python learning with nearly 200 exercises and
+								quizzes. Increase knowledge of Python3 syntax along with deep
+								understanding of Data Structures and Algorithms in the Python
 								syntax.
 							</h4>
 						</motion.div>

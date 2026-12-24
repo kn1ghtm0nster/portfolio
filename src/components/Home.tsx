@@ -10,12 +10,10 @@ const Home = () => {
 			<div className="row">
 				<div className="col">
 					<h1 className="text-center display-1 mb-3 animate__animated animate__fadeIn animate__slower animate__delay-5s">
-						Diego{" "}
-						<span className="main-font-color">Quintanilla</span>
+						Diego <span className="main-font-color">Quintanilla</span>
 					</h1>
 					<h3 className="text-center display-4 mb-3 animate__animated animate__fadeIn animate__slower animate__delay-5s">
-						<span className="main-font-color">Software</span>{" "}
-						Engineer
+						<span className="main-font-color">Software</span> Engineer
 					</h3>
 				</div>
 				<HomeNavBar />

@@ -5,28 +5,19 @@ const Languages = () => {
 	return (
 		<div className="d-flex justify-content-center align-items-center vh-100 row mb-5">
 			<div className="col-sm-4 text-center">
-				<Link
-					to="/contact"
-					className="text-decoration-none text-warning"
-				>
+				<Link to="/contact" className="text-decoration-none text-warning">
 					<i className="bi bi-person-fill link-icon"></i>
 					<p>Contact Info</p>
 				</Link>
 			</div>
 			<div className="col-sm-4 text-center">
-				<Link
-					to="/projects"
-					className="text-decoration-none text-warning"
-				>
+				<Link to="/projects" className="text-decoration-none text-warning">
 					<i className="bi bi-terminal-fill link-icon"></i>
 					<p>Projects</p>
 				</Link>
 			</div>
 			<div className="col-sm-4 text-center">
-				<Link
-					to="/education"
-					className="text-decoration-none text-warning"
-				>
+				<Link to="/education" className="text-decoration-none text-warning">
 					<i className="bi bi-mortarboard-fill link-icon"></i>
 					<p>Education</p>
 				</Link>
@@ -41,8 +32,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Python</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -56,8 +46,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">HTML</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -71,8 +60,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">CSS</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Beginner</span>
+						Exprience: <span className="text-warning">Beginner</span>
 					</p>
 				</div>
 			</div>
@@ -86,8 +74,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Javascript</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -101,8 +88,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Typescript</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning"> Beginner</span>
+						Exprience: <span className="text-warning"> Beginner</span>
 					</p>
 				</div>
 			</div>
@@ -116,8 +102,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Bootstrap</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -131,8 +116,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Bulma</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -146,8 +130,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Material UI</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -162,8 +145,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Flask</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -178,8 +160,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Express.js</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -193,8 +174,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Jest</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -208,8 +188,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">React.js</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -223,8 +202,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">PostgreSQL</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -238,8 +216,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Git</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -254,8 +231,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">GitHub</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
@@ -269,8 +245,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">SQL Alchemy</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Beginner</span>
+						Exprience: <span className="text-warning">Beginner</span>
 					</p>
 				</div>
 			</div>
@@ -286,8 +261,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">Markdown</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Advanced</span>
+						Exprience: <span className="text-warning">Advanced</span>
 					</p>
 				</div>
 			</div>
@@ -301,8 +275,7 @@ const Languages = () => {
 					<p>
 						<span className="text-warning">VS Code</span>
 						<br />
-						Exprience:{" "}
-						<span className="text-warning">Familiar</span>
+						Exprience: <span className="text-warning">Familiar</span>
 					</p>
 				</div>
 			</div>
