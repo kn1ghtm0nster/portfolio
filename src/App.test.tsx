@@ -10,3 +10,7 @@ test("renders the home page", () => {
 	);
 	expect(screen.getByText("Quintanilla")).toBeInTheDocument();
 });
+
+test("TEST: intentionally failing test to verify CI", () => {
+	expect(1 + 1).toBe(3);
+});
