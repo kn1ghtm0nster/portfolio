@@ -312,10 +312,10 @@ const Projects = () => {
 					<hr className="text-warning" />
 					<div className="mt-3 ">
 						<Link to="/" className="btn btn-warning">
-							Home <i class="bi bi-house"></i>
+							Home <i className="bi bi-house"></i>
 						</Link>
 						<a href="#top" className="btn btn-warning mx-2">
-							Top <i class="bi bi-arrow-bar-up"></i>
+							Top <i className="bi bi-arrow-bar-up"></i>
 						</a>
 					</div>
 				</div>
