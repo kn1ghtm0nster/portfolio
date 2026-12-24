@@ -30,8 +30,7 @@ const Contact = () => {
 			<div>
 				<div>
 					<h1 className="display-1 my-3 text-center animate__animated animate__fadeIn animate__fast">
-						Contact{" "}
-						<span className="text-warning">Information</span>
+						Contact <span className="text-warning">Information</span>
 					</h1>
 				</div>
 				<hr className="text-warning my-2 animate__animated animate__fadeIn animate__faster animate__delay-5s"></hr>
