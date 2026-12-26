@@ -26,6 +26,8 @@ nvm use 24.24.0   # nvm-windows needs the version explicitly; nvm-sh: `nvm use` 
 
 ## Deployment
 
-Deployment targets GitHub Pages. `public/CNAME` is copied into `dist/` on build, so the custom domain is preserved when `npm run deploy` publishes to the `gh-pages` branch.
+Deployment targets GitHub Pages and is automated by `.github/workflows/ci.yml`. On every push to `main`, after the Test and Lint & format jobs pass, the workflow builds the site and publishes `dist/` with the official Pages actions. Pull requests only run the checks and never deploy. `public/CNAME` is copied into `dist/` on build, so the custom domain is preserved.
 
-`npm run deploy` runs on your machine, so it uses whichever Node `nvm use` selected. If a GitHub Actions workflow is added later, use `actions/setup-node` with `node-version-file: .nvmrc`.
+One-time setup: in the repository go to Settings → Pages and set Source to **GitHub Actions**.
+
+`npm run deploy` (the old manual `gh-pages` branch publish) still exists but is not needed once Source is set to GitHub Actions.
