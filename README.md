@@ -26,7 +26,7 @@ nvm use 24.24.0   # nvm-windows needs the version explicitly; nvm-sh: `nvm use` 
 
 ## Deployment
 
-Deployment targets GitHub Pages and is automated by `.github/workflows/ci.yml`. On every push to `main`, after the Test and Lint & format jobs pass, the workflow builds the site and publishes `dist/` with the official Pages actions. Pull requests only run the checks and never deploy. There is currently no custom domain (`public/CNAME` was removed); if you add one later, put a `CNAME` file in `public/` so it is copied into `dist/` on build, and set the domain in Settings → Pages.
+Deployment targets GitHub Pages and is automated by `.github/workflows/ci.yml`. On every push to `main`, after the Test and Lint & format jobs pass, the workflow builds the site and publishes `dist/` with the official Pages actions. Pull requests run the checks and also build the site and smoke-test it (served under `/portfolio/`, checked over HTTP and in headless Chromium), but never deploy; only pushes to `main` upload the Pages artifact and deploy. There is currently no custom domain (`public/CNAME` was removed); if you add one later, put a `CNAME` file in `public/` so it is copied into `dist/` on build, and set the domain in Settings → Pages.
 
 One-time setup: in the repository go to Settings → Pages and set Source to **GitHub Actions**.
 
