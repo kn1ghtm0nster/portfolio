@@ -30,4 +30,8 @@ Deployment targets GitHub Pages and is automated by `.github/workflows/ci.yml`. 
 
 One-time setup: in the repository go to Settings → Pages and set Source to **GitHub Actions**.
 
+The site is served at the project path `https://<user>.github.io/portfolio/`, so `vite.config.ts` sets `base: "/portfolio/"` and `BrowserRouter` uses `basename={import.meta.env.BASE_URL}`. If you later move to a custom domain at the root, set `base` back to `"/"` (the router follows automatically). Internal links must use `<Link to="/x">` or `import.meta.env.BASE_URL`, not hard-coded absolute `href="/..."`.
+
+Known limitation: GitHub Pages does not serve `BrowserRouter` deep links on a direct load or refresh (for example `/portfolio/contact` returns a 404 page). Navigating inside the app works. Fixing this would need a `404.html` redirect or `HashRouter`, which is not done yet.
+
 `npm run deploy` (the old manual `gh-pages` branch publish) still exists but is not needed once Source is set to GitHub Actions.
