@@ -46,4 +46,64 @@ jobs:
 
       - run: npm run format:check
 
-  # Later: add a deploy job here with `needs: [test, lint]`.
+  build:
+    name: Build
+    needs: [test, lint]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      # Serve dist/ under /portfolio/ exactly like GitHub Pages would.
+      - name: Serve built site at /portfolio/
+        run: |
+          mkdir site
+          cp -r dist site/portfolio
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory site &
+          sleep 2
+
+      - name: HTTP smoke check (HTML and every referenced asset)
+        run: |
+          base=http://127.0.0.1:4173
+          curl -fsS "$base/portfolio/" -o index.out
+          assets=$(grep -oE '(src|href)="/portfolio/[^"]+"' index.out | sed -E 's/^(src|href)="//; s/"$//')
+          test -n "$assets"
+          for a in $assets; do
+            curl -fsS -o /dev/null "$base$a" && echo "200 $a"
+          done
+
+      - name: Browser smoke test (Chromium)
+        run: |
+          npm install --no-save --no-audit --no-fund playwright
+          npx playwright install --with-deps chromium
+          node .github/scripts/smoke.mjs http://127.0.0.1:4173
+
+      # Pages artifact is only produced on pushes to main.
+      - name: Upload Pages artifact
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -39,7 +39,7 @@ const Contact = () => {
 				</h3>
 				<Nav justified>
 					<NavItem>
-						<NavLink href="/">
+						<NavLink href={import.meta.env.BASE_URL}>
 							<i className="bi bi-house text-white icon animate__animated animate__fadeIn animate__faster animate__delay-1s"></i>
 						</NavLink>
 					</NavItem>
